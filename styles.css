@@ -1,0 +1,59 @@
+:root {
+  color-scheme: light dark;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+}
+
+.app {
+  width: min(92vw, 460px);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 0.25rem;
+}
+
+.score,
+.status {
+  margin: 0.4rem 0;
+}
+
+.board {
+  margin: 0.75rem auto;
+  width: min(92vw, 360px);
+  aspect-ratio: 1;
+  display: grid;
+  grid-template-columns: repeat(16, 1fr);
+  grid-template-rows: repeat(16, 1fr);
+  border: 1px solid currentColor;
+}
+
+.cell {
+  border: 1px solid color-mix(in oklab, currentColor 10%, transparent);
+}
+
+.cell.snake {
+  background: #2f8f2f;
+}
+
+.cell.food {
+  background: #d33f49;
+}
+
+.controls {
+  margin: 0.5rem 0;
+}
+
+.controls button,
+.actions button {
+  min-width: 46px;
+  min-height: 38px;
+  margin: 0.2rem;
+  font-size: 1rem;
+}
